@@ -1,3 +1,5 @@
+<!-- Paste into GitHub Wiki page titled: Getting Started -->
+
 # Getting Started
 
 ## Requirements
