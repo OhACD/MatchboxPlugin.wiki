@@ -2,7 +2,7 @@
 
 # Matchbox — Home
 
-Matchbox is a lightweight social-deduction minigame plugin for Minecraft (2–20 players) 🔥
+Matchbox is a lightweight social-deduction minigame plugin for Minecraft (2–20 players) 
 
 Quick links
 - Getting Started — Getting Started
